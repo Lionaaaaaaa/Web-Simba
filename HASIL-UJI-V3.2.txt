@@ -1,0 +1,26 @@
+SINERGI V3.2 — hasil pengujian
+
+Syntax check Node.js: PASS (seluruh JS aktif).
+
+Uji alur F.5/F.6 (Chromium, snapshot state dan aset lokal):
+Route guards: PASS
+F.5: required letter, file validation, failure, retry, success: PASS
+F.6 returned 113: PASS
+F.6 returned 104: PASS
+F.6 lost 105: PASS
+F.6 damaged 106: PASS
+Same-day deadline, new transaction, duplicate prevention: PASS
+Mixed units and evidence removal: PASS
+Responsive overflow checks: PASS
+
+Uji tanggal per barang (tanggal perangkat disimulasikan):
+280px: required fields, past start, reversed dates, updated minimum, independent schedules, review, submit guard, saved dates and mixed timing: PASS
+390px: required fields, past start, reversed dates, updated minimum, independent schedules, review, submit guard, saved dates and mixed timing: PASS
+768px: required fields, past start, reversed dates, updated minimum, independent schedules, review, submit guard, saved dates and mixed timing: PASS
+1440px: required fields, past start, reversed dates, updated minimum, independent schedules, review, submit guard, saved dates and mixed timing: PASS
+
+Uji interaksi kalender native:
+390px: 4 trusted clicks across both date inputs; native showPicker returned successfully; min date validation PASS
+1440px: 4 trusted clicks across both date inputs; native showPicker returned successfully; min date validation PASS
+
+Catatan: HTTP end-to-end tidak diuji; tidak ada backend atau email nyata. Uji mixed timing menggunakan fungsi mock service, sedangkan alur F.6 diuji melalui UI pada smoke test.

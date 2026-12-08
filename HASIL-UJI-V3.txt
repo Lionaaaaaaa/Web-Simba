@@ -1,0 +1,13 @@
+SINERGI V3 — Hasil pengujian Chromium
+PASS: route guard halaman tanpa draft/transaksi.
+PASS: surat wajib, penolakan TXT dan >1 MB, lampiran sah tampil di review.
+PASS: peminjaman gagal, tidak membuat transaksi; retry mempertahankan draft; berhasil membuat ID dan metadata surat.
+PASS: status Dikembalikan, sistem menghitung tepat waktu dan terlambat sesuai tanggal.
+PASS: status Hilang tanpa bukti, konfirmasi ganti rugi.
+PASS: status Rusak dengan bukti dan keterangan wajib, konfirmasi ganti rugi.
+PASS: tanggal pengembalian sama dengan batas kembali dianggap tepat waktu.
+PASS: ID transaksi baru dapat diuji, pengajuan ulang transaksi yang telah dikembalikan ditolak.
+PASS: unit campuran, penghapusan bukti tidak menghapus status atau keterangan, pembatalan perubahan status.
+PASS: pemeriksaan overflow horizontal 390px dan 1440px pada formulir surat, status, review dan hasil.
+PASS: node --check untuk file JavaScript.
+Batas: HTTP localhost diblokir oleh lingkungan pengujian. Browser diuji dengan injeksi HTML/CSS/JS dan snapshot state antarlayar; bukan navigasi HTTP langsung. Tidak menguji integrasi server, pengiriman email, maupun upload nyata karena prototipe frontend.

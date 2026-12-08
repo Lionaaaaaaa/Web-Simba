@@ -1,0 +1,4 @@
+PASS — Chromium, viewport 390 dan 1366: tombol Tambah memunculkan kedua kolom tanggal; validasi kosong dan terbalik; pengajuan 9 Desember, mulai 10 Desember, batas 12 Desember 2026; review dan hasil pengiriman.
+PASS — calendar.py, 280/390/768/1440: tanggal lampau, validasi, jadwal independen, review, penyimpanan, pengembalian tepat waktu dan terlambat dalam satu ID.
+PASS — calendar_click.py, 390/1440: kedua input membuka picker native melalui klik; validasi min.
+Batas: navigasi HTTP diblokir (ERR_BLOCKED_BY_ADMINISTRATOR); pengujian menggunakan aset lokal dan snapshot state, bukan Live Server pengguna. Penyebab tampilan versi lama belum terkonfirmasi.
